@@ -24,7 +24,7 @@
             <artifactId>slf4j-simple</artifactId>
             <version>2.0.9</version>
         </dependency>
-        <!-- Exceptions hendeling -->
+        <!-- Exceptions handling -->
         <dependency>
             <groupId>org.scalameta</groupId>
             <artifactId>exceptions_2.11</artifactId>
@@ -32,6 +32,19 @@
         </dependency>
 
     </dependencies>
-  <name>Archetype - githubActivity</name>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <!-- Set Java version to 15-->
+                    <source>15</source>
+                    <target>15</target>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+    <name>Archetype - githubActivity</name>
   <url>http://maven.apache.org</url>
 </project>
